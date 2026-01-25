@@ -19,3 +19,23 @@
 [![](https://visitcount.itsvg.in/api?id=abdullahsl6949-hash&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# Hi, I'm Abdullah! 👋
+
+## 🚀 My AI Journey
+I am a self-taught Machine Learning Engineer focused on building high-impact AI solutions. My current focus is mastering Deep Learning architectures to solve real-world medical challenges.
+
+### 🛠 Tech Stack
+- **Languages:** Python (NumPy, Pandas, Matplotlib)
+- **Frameworks:** TensorFlow, Keras, Scikit-Learn
+- **Specializations:** Neural Networks, Supervised Learning, Classical ML
+
+### 🧪 Current Project: Breast Cancer Detection
+I am currently optimizing a diagnostic model. 
+- **Phase 1:** Logistic Regression (Baseline: 96% Accuracy)
+- **Phase 2 (In Progress):** Deep Neural Network (Target: 100% Recall)
+
+### 📈 Progress Tracking
+- [X] Classical Machine Learning Foundations
+- [X] Neural Network Architecture & Forward Prop
+- [ ] Deep Learning Specialization (Andrew Ng)
+- [ ] Decision Trees & Random Forests
